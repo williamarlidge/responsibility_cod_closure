@@ -1,0 +1,54 @@
+{
+  "title": "Code and data for: German recreational anglers' attributions of causal responsibility for the collapse of the western Baltic cod (Gadus morhua) stock",
+  "upload_type": "software",
+  "description": "<p>R code and survey data accompanying Arlidge, W. N. S., Riepe, C., Baumgärtner, S., & Arlinghaus, R. German recreational anglers' attributions of causal responsibility for the collapse of the western Baltic cod (<i>Gadus morhua</i>) stock (in press, Marine Policy, https://doi.org/10.1016/j.marpol.2026.107373).</p><p>This release contains all R scripts, survey data and outputs needed to reproduce the weighted descriptive statistics, survey-weighted t tests, Wilcoxon signed-rank tests, Spearman correlations, and all figures and tables in the main text and Supplementary Materials, including the replication of the post-stratification weights. See README.md for details.</p>",
+  "creators": [
+    {
+      "name": "Arlidge, William N. S.",
+      "affiliation": "Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin, Germany",
+      "orcid": "0000-0002-1807-4150"
+    },
+    {
+      "name": "Riepe, Carsten",
+      "affiliation": "Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin, Germany",
+      "orcid": "0000-0002-9148-210X"
+    },
+    {
+      "name": "Baumgärtner, Stefan",
+      "affiliation": "University of Freiburg, Germany",
+      "orcid": "0000-0001-8314-8462"
+    },
+    {
+      "name": "Arlinghaus, Robert",
+      "affiliation": "Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin, Germany; Humboldt-Universität zu Berlin, Germany",
+      "orcid": "0000-0003-2861-527X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Koemle, Dieter",
+      "affiliation": "Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin, Germany",
+      "type": "DataCurator"
+    }
+  ],
+  "keywords": [
+    "attribution",
+    "causality",
+    "regime shift",
+    "responsibility",
+    "stock collapse",
+    "tipping point",
+    "recreational fisheries",
+    "western Baltic cod"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.marpol.2026.107373",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "notes": "Funded by the German Federal Ministry of Education and Research (BMBF), marEEchange project, grant numbers 01LC2326C (SB) and 01LC2326D (RA)."
+}
